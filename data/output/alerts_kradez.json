@@ -1,0 +1,253 @@
+{
+  "source_video": "kradez.mp4",
+  "processed_at": "2026-02-12T16:29:45.446406+00:00",
+  "resolution": "1352x720",
+  "fps": 30,
+  "total_frames": 701,
+  "processing_time_sec": 19.97,
+  "processing_speed_fps": 35.1,
+  "alert_summary": {
+    "ABANDONED_OBJECT": 12,
+    "LOITERING": 5
+  },
+  "alerts": [
+    {
+      "timestamp_sec": 9.93,
+      "frame_id": 298,
+      "type": "ABANDONED_OBJECT",
+      "description": "Unattended object (id 0) for 3.0s \u2013 no longer tracked but was left behind",
+      "confidence": 0.65,
+      "class_name": "unknown",
+      "box": [
+        975,
+        2,
+        1115,
+        176
+      ]
+    },
+    {
+      "timestamp_sec": 11.07,
+      "frame_id": 332,
+      "type": "LOITERING",
+      "description": "Person (id 0) loitering for 9.8s",
+      "confidence": 0.828,
+      "class_name": "person",
+      "box": [
+        1222,
+        1,
+        1348,
+        229
+      ]
+    },
+    {
+      "timestamp_sec": 11.93,
+      "frame_id": 358,
+      "type": "ABANDONED_OBJECT",
+      "description": "Unattended object (id 56) for 3.0s \u2013 no longer tracked but was left behind",
+      "confidence": 0.65,
+      "class_name": "unknown",
+      "box": [
+        331,
+        0,
+        555,
+        226
+      ]
+    },
+    {
+      "timestamp_sec": 12.93,
+      "frame_id": 388,
+      "type": "ABANDONED_OBJECT",
+      "description": "Unattended object (id 0) for 6.0s \u2013 no longer tracked but was left behind",
+      "confidence": 0.8,
+      "class_name": "unknown",
+      "box": [
+        975,
+        2,
+        1115,
+        176
+      ]
+    },
+    {
+      "timestamp_sec": 14.3,
+      "frame_id": 429,
+      "type": "LOITERING",
+      "description": "Person (id 0) loitering for 13.1s",
+      "confidence": 0.936,
+      "class_name": "person",
+      "box": [
+        127,
+        366,
+        384,
+        711
+      ]
+    },
+    {
+      "timestamp_sec": 14.93,
+      "frame_id": 448,
+      "type": "ABANDONED_OBJECT",
+      "description": "Unattended object (id 56) for 6.0s \u2013 no longer tracked but was left behind",
+      "confidence": 0.8,
+      "class_name": "unknown",
+      "box": [
+        340,
+        0,
+        559,
+        221
+      ]
+    },
+    {
+      "timestamp_sec": 15.93,
+      "frame_id": 478,
+      "type": "ABANDONED_OBJECT",
+      "description": "Unattended object (id 0) for 9.0s \u2013 no longer tracked but was left behind",
+      "confidence": 0.95,
+      "class_name": "unknown",
+      "box": [
+        683,
+        1,
+        996,
+        163
+      ]
+    },
+    {
+      "timestamp_sec": 16.07,
+      "frame_id": 482,
+      "type": "ABANDONED_OBJECT",
+      "description": "Unattended object (id 40) for 3.0s \u2013 no longer tracked but was left behind",
+      "confidence": 0.65,
+      "class_name": "unknown",
+      "box": [
+        732,
+        0,
+        915,
+        177
+      ]
+    },
+    {
+      "timestamp_sec": 17.43,
+      "frame_id": 523,
+      "type": "LOITERING",
+      "description": "Person (id 0) loitering for 16.2s",
+      "confidence": 0.99,
+      "class_name": "person",
+      "box": [
+        0,
+        204,
+        178,
+        544
+      ]
+    },
+    {
+      "timestamp_sec": 17.93,
+      "frame_id": 538,
+      "type": "ABANDONED_OBJECT",
+      "description": "Unattended object (id 56) for 9.0s \u2013 no longer tracked but was left behind",
+      "confidence": 0.95,
+      "class_name": "unknown",
+      "box": [
+        340,
+        0,
+        559,
+        221
+      ]
+    },
+    {
+      "timestamp_sec": 18.93,
+      "frame_id": 568,
+      "type": "ABANDONED_OBJECT",
+      "description": "Unattended object (id 0) for 12.0s \u2013 no longer tracked but was left behind",
+      "confidence": 0.99,
+      "class_name": "unknown",
+      "box": [
+        694,
+        0,
+        1003,
+        151
+      ]
+    },
+    {
+      "timestamp_sec": 19.07,
+      "frame_id": 572,
+      "type": "ABANDONED_OBJECT",
+      "description": "Unattended object (id 40) for 6.0s \u2013 no longer tracked but was left behind",
+      "confidence": 0.8,
+      "class_name": "unknown",
+      "box": [
+        732,
+        0,
+        915,
+        177
+      ]
+    },
+    {
+      "timestamp_sec": 20.83,
+      "frame_id": 625,
+      "type": "LOITERING",
+      "description": "Person (id 0) loitering for 19.6s",
+      "confidence": 0.99,
+      "class_name": "person",
+      "box": [
+        348,
+        0,
+        503,
+        289
+      ]
+    },
+    {
+      "timestamp_sec": 20.93,
+      "frame_id": 628,
+      "type": "ABANDONED_OBJECT",
+      "description": "Unattended object (id 56) for 12.0s \u2013 no longer tracked but was left behind",
+      "confidence": 0.99,
+      "class_name": "unknown",
+      "box": [
+        340,
+        0,
+        559,
+        221
+      ]
+    },
+    {
+      "timestamp_sec": 21.93,
+      "frame_id": 658,
+      "type": "ABANDONED_OBJECT",
+      "description": "Unattended object (id 0) for 15.0s \u2013 no longer tracked but was left behind",
+      "confidence": 0.99,
+      "class_name": "unknown",
+      "box": [
+        677,
+        0,
+        854,
+        166
+      ]
+    },
+    {
+      "timestamp_sec": 22.07,
+      "frame_id": 662,
+      "type": "ABANDONED_OBJECT",
+      "description": "Unattended object (id 40) for 9.0s \u2013 no longer tracked but was left behind",
+      "confidence": 0.95,
+      "class_name": "unknown",
+      "box": [
+        732,
+        0,
+        915,
+        177
+      ]
+    },
+    {
+      "timestamp_sec": 22.17,
+      "frame_id": 665,
+      "type": "LOITERING",
+      "description": "Person (id 1) loitering for 16.2s",
+      "confidence": 0.99,
+      "class_name": "person",
+      "box": [
+        166,
+        23,
+        290,
+        259
+      ]
+    }
+  ]
+}

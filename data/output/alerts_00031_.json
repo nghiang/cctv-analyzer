@@ -1,0 +1,28 @@
+{
+  "source_video": "00031_.mp4",
+  "processed_at": "2026-02-12T16:29:14.940734+00:00",
+  "resolution": "640x640",
+  "fps": 24,
+  "total_frames": 177,
+  "processing_time_sec": 6.92,
+  "processing_speed_fps": 25.6,
+  "alert_summary": {
+    "ABANDONED_OBJECT": 1
+  },
+  "alerts": [
+    {
+      "timestamp_sec": 6.62,
+      "frame_id": 159,
+      "type": "ABANDONED_OBJECT",
+      "description": "Unattended object (id 13) for 3.0s \u2013 no longer tracked but was left behind",
+      "confidence": 0.652,
+      "class_name": "unknown",
+      "box": [
+        342,
+        491,
+        427,
+        549
+      ]
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "source_video": "00036_.mp4",
+  "processed_at": "2026-02-12T16:29:25.468316+00:00",
+  "resolution": "640x640",
+  "fps": 24,
+  "total_frames": 173,
+  "processing_time_sec": 10.52,
+  "processing_speed_fps": 16.4,
+  "alert_summary": {
+    "FIGHT": 1
+  },
+  "alerts": [
+    {
+      "timestamp_sec": 3.29,
+      "frame_id": 79,
+      "type": "FIGHT",
+      "description": "Fight detected: persons 14 & 16 | score 0.39 over 1.0s | dist 125px, IoU 0.00 | P14: wrist_vel=9 hands_up=0 | P16: wrist_vel=6 hands_up=0",
+      "confidence": 0.887,
+      "class_name": "person",
+      "box": [
+        435,
+        373,
+        627,
+        536
+      ]
+    }
+  ]
+}

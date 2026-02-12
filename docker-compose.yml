@@ -1,0 +1,8 @@
+version: '3.8'
+
+services:
+  cctv-analyzer:
+    build: .
+    volumes:
+      - ./data:/data
+    command: [ "--input", "/data", "--output", "/data/output" ]
